@@ -1,0 +1,12 @@
+torch>=1.13.0
+torchvision>=0.14.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+Pillow>=9.0.0
+matplotlib>=3.5.0
+tqdm>=4.64.0
+opencv-python>=4.6.0
+seaborn>=0.11.0
+timm>=0.9.0
+# CLIP 依赖（用于无监督特征提取）
+git+https://github.com/openai/CLIP.git
